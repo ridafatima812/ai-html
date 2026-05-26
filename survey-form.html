@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Survey Form</title>
+</head>
+<body>
+
+  <center>
+    <h2>Survey Form</h2>
+    <p>Let us know how we can improve freeCodeCamp</p>
+  </center>
+<center>
+  
+  <form action="#" method="post">
+
+    <table border="0" cellpadding="6" cellspacing="4">
+
+      
+
+      <tr>
+        <td align="right"><label for="fullname">* Name:</label></td>
+        <td><input type="text" id="fullname" name="fullname" placeholder="Enter your name" required></td>
+      </tr>
+
+      <tr>
+        <td align="right"><label for="email">* Email:</label></td>
+        <td><input type="email" id="email" name="email" placeholder="Enter your Email" required></td>
+      </tr>
+
+      <tr>
+        <td align="right"><label for="age">* Age:</label></td>
+        <td><input type="age" id="age" name="age" placeholder="Age" min="10" max="120"></td>
+      </tr>
+
+      
+     
+
+      <tr>
+        <td align="right"><label for="role">Which option best describes your current role?</label></td>
+        <td>
+          <select id="role" name="role">
+            <option value="">Select an option</option>
+            <option value="student">Student</option>
+            <option value="fulltime">Full Time Job</option>
+            <option value="parttime">Part Time Job</option>
+            <option value="other">Other</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right" valign="top">How likely is it that you would recommend <br> freeCodeCamp to a friend?</td>
+        <td>
+          <input type="radio" id="definitely" name="recommend" value="definitely">
+          <label for="definitely">Definitely</label><br>
+          <input type="radio" id="maybe" name="recommend" value="maybe">
+          <label for="maybe">Maybe</label><br>
+          <input type="radio" id="notsure" name="recommend" value="notsure">
+          <label for="notsure">Not sure</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><label for="fcc_like">What do you like most in FCC:</label></td>
+        <td>
+          <select id="fcc_like" name="fcc_like">
+            <option value="">Select an option</option>
+            <option value="challenges">Challenges</option>
+            <option value="projects">Projects</option>
+            <option value="community">Community</option>
+            <option value="opensource">Open Source</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right" valign="top">Things that should be improved in the future<br>(Check all that apply):</td>
+        <td>
+          <input type="checkbox" id="frontend" name="improve" value="frontend">
+          <label for="frontend">Front-end Projects</label><br>
+          <input type="checkbox" id="backend" name="improve" value="backend">
+          <label for="backend">Back-end Projects</label><br>
+          <input type="checkbox" id="dataviz" name="improve" value="dataviz">
+          <label for="dataviz">Data Visualization</label><br>
+          
+        </td>
+      </tr>
+
+     
+
+    </table>
+
+  </form>
+  </center>
+
+</body>
+</html>
